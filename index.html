@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Quote Saver</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header class="hero">
+        <p class="eyebrow">LocalStorage demo</p>
+        <h1>Mini Quote Saver</h1>
+        <p class="lede">Capture favorite lines, keep them offline, and manage them with simple add and delete controls.</p>
+      </header>
+
+      <form id="quoteForm" class="quote-form" novalidate>
+        <label for="quoteInput">Quote</label>
+        <div class="input-row">
+          <input id="quoteInput" name="quote" type="text" placeholder="Type something inspiring..." autocomplete="off" required>
+          <button type="submit">Add Quote</button>
+        </div>
+        <p class="hint">Press Enter to save. Everything stays in your browser.</p>
+      </form>
+
+      <div class="list-header">
+        <h2>Saved Quotes</h2>
+        <button id="clearBtn" type="button" class="ghost">Clear all</button>
+      </div>
+
+      <ul id="quoteList" class="quote-list" aria-live="polite"></ul>
+      <p id="emptyState" class="empty">No quotes yet. Add your first favorite line.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
